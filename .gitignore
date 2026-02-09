@@ -30,10 +30,10 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 <<<<<<< HEAD
 
 ### Environment variables ###
-.env
 =======
 >>>>>>> b01f80978e572bab3b19ec1cac6d80f473f913d5
+config.bat
+node_modules
